@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: lightseagreen;
+}
+
+nav {
+    background-color: darkgreen;
+    color: antiquewhite;
+    height: 60px;
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    padding: 0 20px;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+.gameContainer {
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.gamePlay {
+    background-color: red;
+}
+
+.box {
+    background-color: blue;
+}
+
+.boxText {
+    background-color: white;
+}
+
+#winImage {
+    width: 50%;
+    opacity: 0;
+}
